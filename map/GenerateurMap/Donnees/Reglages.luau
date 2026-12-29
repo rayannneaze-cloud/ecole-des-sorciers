@@ -1,0 +1,4 @@
+-- Donnees generees automatiquement depuis la map (ne pas modifier a la main)
+return game:GetService("HttpService"):JSONDecode([==[
+{"terrain":{"LeafyGrass":["769c76","Pack_Sousbois"],"Rock":["ffffff","Pack_Roche"],"Basalt":["c8c8c8","Pack_Ballast"],"Sand":["fffaf0","Pack_Gravier"],"Grass":["80ba8a","Pack_Lande"],"Cobblestone":["ebe6e1","Pack_Paves"],"Mud":["ffffff","Pack_Vase"],"Slate":["ffffff","Pack_RocheGrise"],"Ground":["ffffff","Pack_Terre"],"Snow":["ffffff","Pack_Neige"]},"lumiere":{"ClockTime":7.349999904632568,"ColorShift_Bottom":"000000","EnvironmentDiffuseScale":0.800000011920929,"EnvironmentSpecularScale":0.5,"ColorShift_Top":"ffd6a0","GeographicLatitude":48,"Ambient":"4a4846","OutdoorAmbient":"7a7876","ExposureCompensation":0.11999999731779099,"Brightness":2.5999999046325685,"ShadowSoftness":0.20000000298023225,"GlobalShadows":true},"depart":[-245,152.75,900]}
+]==])

@@ -1,0 +1,30 @@
+{
+  "name": "Ecole des sorciers",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": { "$path": "src/serveur" },
+    "ServerStorage": {
+      "GenerateurMap": { "$path": "map/GenerateurMap.rbxm" },
+      "PlanTerrain": { "$path": "src/partage/PlanTerrain.luau" },
+      "KitChateau": { "$path": "chateau/KitChateau.luau" },
+      "ConstruireChateau": { "$path": "chateau/ConstruireChateau.luau" },
+      "HabillerChateau": { "$path": "chateau/HabillerChateau.luau" },
+      "KitPieces": { "$path": "modeles/roblox/KitPieces.rbxm" },
+      "PiecesIA": { "$path": "modeles/roblox/PiecesIA.rbxm" }
+    },
+    "ReplicatedStorage": {
+      "PlanTerrain": { "$path": "src/partage/PlanTerrain.luau" },
+      "VerdurePlan": { "$path": "src/partage/VerdurePlan.luau" },
+      "Animations": { "$path": "modeles/roblox/Animations.rbxm" },
+      "Inputs": { "$path": "modeles/roblox/Inputs.rbxm" },
+      "Verdure": { "$path": "modeles/roblox/Verdure.rbxm" },
+      "HerbeModeles": { "$path": "modeles/roblox/HerbeModeles.rbxm" },
+      "RegardTete": { "$className": "UnreliableRemoteEvent" }
+    },
+    "StarterPlayer": {
+      "$properties": { "CharacterWalkSpeed": 6.5, "EnableMouseLockOption": false },
+      "StarterPlayerScripts": { "$path": "src/client" },
+      "StarterCharacterScripts": { "$path": "src/personnage" }
+    }
+  }
+}
