@@ -7,7 +7,7 @@
 - `Pas encore fait` : rien n'a été ouvert dans Roblox Studio. À vérifier là-bas : lumière, collisions, vitesse. `outils/DansStudio.luau` doit exécuter une recette dans Studio, il n'a pas été testé.
 - `Import simple` : les fichiers `glb/` s'importent avec l'importateur 3D de Studio (1 unité = 1 stud).
 - `Poids` : en moyenne 11 000 triangles par modèle, au-dessus de la cible de 2 000 à 9 000. Les tours, couronnes et le portail (34 000 en trois pièces) sont les plus lourds. Aucune pièce ne dépasse 20 000.
-- `Tours` : les étages sont pleins par défaut. Pour percer une porte ou une fenêtre, remplir `OUVERTURES` (E0001, E0002, E0032) ou ajouter `ouvertures` dans la recette ; cela ne marche que pour les tours rondes et n'a pas été essayé.
+- `Tours` : les étages sont pleins par défaut. Pour percer une porte ou une fenêtre, ajouter dans la recette `ouvertures={{a=0,l=3.1,h=11,y=0}}` (angle en radians, demi-largeur, hauteur, appui). Essayé sur E0001 (ronde) et E0032 (octogonale) : le mur, l'intérieur et les décors s'écartent tout seuls.
 - `I0341` : banc : 4,6 de haut au lieu de 13,6, assise à 1,85.
 - `I0340` : table longue : 3,25 de haut et 4,7 de large au lieu de 8,5 et 11,3.
 - `I0342` : table haute : 3,4 de haut au lieu de 22, et 4,6 de profondeur au lieu de 15,1.
