@@ -1,0 +1,2 @@
+-- Socle de la tour de la Bibliotheque : seize pans, livres de pierre ouverts dans des niches
+return function(S) return S.fab.tour({ref="E0021",D=24,H=26,g=89,teinte="gris",motif=S.motif.livre,bas=4,deb=1.35,pans=10,socle={1.1,3},bandes={{.38,"larmier",.6,.9},{.72,"larmier",.5,.7},{1,"corniche",1.0,1.5}},pilastres={n=5,w=1.5,d=.7,y0=.11,y1=.95,ph=math.pi/10},arcatures={{n=10,y=.42,l=1.7,h=.27}},medailles={{n=10,y=.55,r=.95,d=.12,seg=12},{n=10,y=.25,r=1.7},{n=5,y=.84,r=1.4,seg=14}}}) end

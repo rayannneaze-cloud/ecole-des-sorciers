@@ -1,0 +1,2 @@
+-- Etage 1 de la tour de la Direction : octogone a contreforts d'angle, clefs sculptees
+return function(S) local OUVERTURES={} return S.fab.tour({ref="E0032",D=24,H=21.7,g=57,teinte="gris",motif=S.motif.cle,pans=8,deb=1.25,socle={.8,2.2},bandes={{.45,"larmier",.5,.75},{1,"corniche",.95,1.4}},pilastres={n=8,t="contrefort",ph=math.pi/8,y0=.1,y1=.88,w=1.8,d=1.5,etages={{.5,1,1},{.86,.6,.85}}},medailles={{n=8,y=.70,r=1.7}},arcatures={{n=8,y=.14,l=1.6,h=.27}}}) end

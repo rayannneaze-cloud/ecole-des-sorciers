@@ -1,0 +1,2 @@
+-- Mur haut 9 : contrefort central massif a statue de heron, arcs de decharge
+return function(S) return S.fab.mur({ref="E0335",W=24,H=21.4,D=8.8,g=157,teinte="vert",motif=S.motif.heron,bas=6,ep=3.6,bandes={{0,"socle",.5,2},{13.2,"larmier",.5,.8},{20,"corniche",.8,1.4}},contreforts={{x=0,e={{.36,4.4,4.4},{.64,2.8,3.4},{.88,1.4,2.8}},m=2}},arcs={{x=-7,l=3,ys=5.6,y0=1.9},{x=7,l=3,ys=5.6,y0=1.9}},medailles={{xs={-7,7},y=7.2,r=1.7,n=24},{xs={-7,7},y=16.6,r=1.3}}}) end

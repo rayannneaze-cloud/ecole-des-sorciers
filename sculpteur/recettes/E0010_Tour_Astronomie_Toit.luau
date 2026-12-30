@@ -1,0 +1,2 @@
+-- Toit de la tour d'Astronomie : pyramide octogonale evasee, quatre lucarnes, grande etoile de bronze au sommet
+return function(S) local pi=math.pi local L={} for i=0,3 do L[i+1]={a=i*pi/2,r=12.6,y=4.6,w=1.8,h=4.2} end return S.fab.toit({ref="E0010",R=17.4,H=32.3,g=7,ard="noir",nc=8,motif=function(x,y) return S.motif.etoile(x,y,8,.36) end,motifl=S.motif.etoile,he=3,hm=3.4,epm=.32,lucarnes=L,prof=function(k) return .80*(1-k)^1.05+.20*(1-k)^5 end}) end

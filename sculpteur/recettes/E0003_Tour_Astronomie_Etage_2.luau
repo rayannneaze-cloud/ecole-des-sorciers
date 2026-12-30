@@ -1,0 +1,2 @@
+-- Etage 2 de la tour d'Astronomie : douze pans, etoiles hautes, lesenes fines
+return function(S) return S.fab.tour({ref="E0003",D=19.3,H=23,g=81,teinte="sombre",motif=S.motif.etoile,deb=1.0,pans=12,ep=2.2,socle={.6,1.6},bandes={{.30,"larmier",.45,.7},{.62,"larmier",.45,.7},{1,"corniche",.8,1.2}},pilastres={n=12,w=.9,d=.4,y0=.07,y1=.95,ph=math.pi/12},medailles={{n=6,y=.79,r=1.35},{n=6,y=.46,r=1.35,ph=math.pi/6}}}) end

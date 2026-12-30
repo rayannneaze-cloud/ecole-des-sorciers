@@ -1,0 +1,2 @@
+-- Etage 2 de la tour de la Direction : douze colonnes, clefs, large corniche
+return function(S) return S.fab.tour({ref="E0033",D=21.5,H=23,g=97,teinte="gris",motif=S.motif.cle,deb=1.15,ep=2.3,socle={.8,2},bandes={{.2,"larmier",.5,.7},{.80,"corniche",.7,1.0},{1,"corniche",1.0,1.4}},pilastres={n=12,t="colonne",r=.48,y0=.235,y1=.80,tb=3.2},medailles={{n=12,y=.885,r=.85},{n=12,y=.53,r=1.05,ph=math.pi/12}}}) end

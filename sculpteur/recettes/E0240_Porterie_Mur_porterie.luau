@@ -1,0 +1,2 @@
+-- Mur de la porterie : meurtrieres, bossages, deux contreforts et creneaux
+return function(S) return S.fab.mur({ref="E0240",W=19.7,H=20,D=9,g=125,teinte="sombre",motif=S.motif.oeil,bas=3,ep=4,talus={1.2,3.4},creneaux={n=5,h=2.0,ep=1.5},bandes={{8.4,"larmier",.5,.8},{15.8,"corniche",.7,1.2}},contreforts={{x=-7.6,e={{.4,4.0,2.8},{.76,2.6,2.4}},m=2},{x=7.6,e={{.4,4.0,2.8},{.76,2.6,2.4}},m=2}},niches={{xs={-3.4,3.4},y=9.8,l=.55,h=4.6,e=.25}},medailles={{xs={0},y=12.2,r=1.9,n=26}}}) end

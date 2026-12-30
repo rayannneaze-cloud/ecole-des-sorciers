@@ -1,0 +1,2 @@
+-- Meuble a cartes de l observatoire : six tiroirs plats, rose des vents, cartes roulees sur le dessus
+return function(S) local V3=Vector3.new return S.fab.commode({ref="I0531",W=4.2,H=5,D=4.2,g=13,bois="rouge",motif=S.motif.vents,plinthe=.6,tiroirs={.55,.55,.55,.55,.55,.55},plus=function(o,B,bo,p) local zp=S.zd(o,1,1,1,function(x,y) local k=.8+.3*S.fbm(x*3,y*3,2) return 126*k,106*k,76*k,0,240,0 end) for i=0,2 do S.tube(o,zp,{V3(-1.5,5.0+.18,-.6+i*.42),V3(1.4,5.0+.18,-.7+i*.45)},.17,8,{W=3}) end end}) end

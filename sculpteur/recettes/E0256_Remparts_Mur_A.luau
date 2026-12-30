@@ -1,0 +1,2 @@
+-- Rempart A : fruit prononce, corbeaux sous le parapet, sept merlons
+return function(S) local V3=Vector3.new return S.fab.mur({ref="E0256",W=19.9,H=20,D=5.3,g=127,teinte="gris",motif=S.motif.oeil,bas=5,ep=3.6,talus={1.1,5.5},abime=.06,creneaux={n=5,h=2.2,ep=1.3},bandes={{9.4,"larmier",.4,.7}},niches={{xs={-5,5},y=10.4,l=.5,h=4,e=.22}},plus=function(o,M,zf,zr,H) for i=0,9 do local x=-9+i*2 S.console(o,M,function(u,v,q) return V3(x+u,H-2.2+v,zf-q) end,.8,1.3,.8,2) end S.boite(o,M.nu,V3(0,H-.6,zf-.4),9.95,.32,.5,{M=M,ch=.08}) end}) end

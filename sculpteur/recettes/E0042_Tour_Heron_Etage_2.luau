@@ -1,0 +1,2 @@
+-- Etage 2 de la tour du Heron : octogone large, arcature continue
+return function(S) return S.fab.tour({ref="E0042",D=23,H=18.8,g=103,teinte="vert",motif=S.motif.heron,deb=1.0,pans=8,ep=2.3,socle={.7,1.7},bandes={{.66,"larmier",.5,.7},{1,"corniche",.8,1.2}},arcatures={{n=8,y=.13,l=1.3,h=.48},{n=8,y=.13,l=1.0,h=.44,ph=.26},{n=8,y=.13,l=1.0,h=.44,ph=-.26}},medailles={{n=8,y=.81,r=1.35,seg=20}}}) end

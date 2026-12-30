@@ -1,0 +1,2 @@
+-- Mur haut 6 : deux forts contreforts, chouettes dans leurs niches
+return function(S) return S.fab.mur({ref="E0332",W=24,H=24,D=7.3,g=151,motif=S.motif.hibou,bas=4,ep=3.6,bandes={{0,"socle",.6,2.2},{14.4,"larmier",.5,.8},{22.6,"corniche",.8,1.4}},contreforts={{x=-8,e={{.32,3.0,3},{.62,2.0,2.6},{.88,1.1,2.2}},m=2},{x=8,e={{.32,3.0,3},{.62,2.0,2.6},{.88,1.1,2.2}},m=2}},niches={{xs={-3,3},y=4.6,l=1.7,h=8,e=.4,bete="chouette",hb=4}},medailles={{xs={0},y=18.4,r=2.1,n=26}}}) end

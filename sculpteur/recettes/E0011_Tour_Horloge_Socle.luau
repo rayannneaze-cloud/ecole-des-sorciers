@@ -1,0 +1,2 @@
+-- Socle de la tour de l'Horloge : plan carre a pans coupes, gros contreforts, cadrans sculptes
+return function(S) return S.fab.tour({ref="E0011",D=26,H=21.7,g=83,teinte="chaud",motif=S.motif.cadran,bas=4,deb=2.0,socle={1.0,2.8},bandes={{.55,"larmier",.6,.8},{1,"corniche",.95,1.4}},pilastres={n=8,t="contrefort",ph=math.pi/8,y0=.05,y1=.9,w=2.3,d=2.0,etages={{.55,1,1},{.88,.55,.8}}},arcatures={{n=8,y=.17,l=1.9,h=.34}},medailles={{n=8,y=.73,r=1.9,seg=22}}}) end

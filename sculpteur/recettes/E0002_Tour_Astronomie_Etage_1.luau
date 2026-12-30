@@ -1,0 +1,2 @@
+-- Etage 1 de la tour d'Astronomie : arcature haute, etoiles, colonnettes engagees
+return function(S) local OUVERTURES={} return S.fab.tour({ref="E0002",D=24,H=21.2,g=53,teinte="sombre",motif=S.motif.etoile,deb=.95,socle={.75,1.8},ouvertures=OUVERTURES,bandes={{.36,"larmier",.5,.7},{.78,"tore",.45,.6},{1,"corniche",.8,1.2}},pilastres={n=8,t="colonne",r=.5,y0=.39,y1=.78,ph=math.pi/8},arcatures={{n=16,y=.41,l=1.3,h=.33,ph=math.pi/16}},medailles={{n=8,y=.87,r=1.05,ph=math.pi/8},{n=8,y=.22,r=1.5}}}) end

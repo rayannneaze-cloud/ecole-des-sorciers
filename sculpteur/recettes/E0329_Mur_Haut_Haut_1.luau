@@ -1,0 +1,2 @@
+-- Mur haut 1 : trois grandes arcades aveugles sur colonnes
+return function(S) return S.fab.mur({ref="E0329",W=21.2,H=24,D=6.6,g=145,motif=S.motif.calice,bas=3,ep=4.6,bandes={{0,"socle",.6,2.2},{19.2,"larmier",.5,.8},{22.6,"corniche",.8,1.4}},arcs={{x=-6.9,l=2.4,ys=12,y0=2.1},{x=0,l=2.4,ys=12,y0=2.1},{x=6.9,l=2.4,ys=12,y0=2.1}},colonnes={{xs={-3.45,3.45,-10,10},y=2.1,h=16.9,r=.5}},niches={{xs={-6.9,0,6.9},y=3.6,l=1.3,h=8.2,e=.3}},medailles={{xs={-6.9,0,6.9},y=14.0,r=1.15},{xs={-3.45,3.45},y=21.2,r=.75}}}) end

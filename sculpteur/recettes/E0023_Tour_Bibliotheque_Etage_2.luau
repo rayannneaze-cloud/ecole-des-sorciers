@@ -1,0 +1,2 @@
+-- Etage 2 de la tour de la Bibliotheque : octogone, hautes niches jumelles, livres en frise
+return function(S) return S.fab.tour({ref="E0023",D=20.6,H=23,g=93,teinte="gris",motif=S.motif.livre,deb=1.05,ep=2.2,pans=8,socle={.7,1.7},bandes={{.70,"larmier",.55,.8},{1,"corniche",.85,1.3}},pilastres={n=8,w=1.4,d=.6,y0=.08,y1=.94,ph=math.pi/8},arcatures={{n=8,y=.14,l=1.05,h=.46,ph=.135},{n=8,y=.14,l=1.05,h=.46,ph=-.135}},medailles={{n=8,y=.84,r=1.35,seg=20}}}) end

@@ -1,0 +1,11 @@
+-- Banniere de velours use, calice et etoiles brodes au fil terni, franges, hampe de bois et pommes de bronze. Double face.
+-- COULEUR : bordeaux par defaut, a changer ici pour chaque maison
+return function(S) local COULEUR,FIL={74,24,28},{128,100,56} local V3=Vector3.new local X,Y,Z=Vector3.xAxis,Vector3.yAxis,Vector3.zAxis local o=S.nouveau() local B=S.boiserie(o,"sombre",{nb=0,w=1.2,h=7}) local zm=S.metaux(o,"bronze",1.5,1.5) local W,H=6.2,12.6 local mo=S.motif
+local function bas(x) local k=(math.abs(x)/(W/2)*1.5) local f=k%1 return k<.5 and 1.6-3.2*k*1.0+0 or (k<1 and 3.2*(k-.5) or 1.6-3.2*(k-1)) end
+local function brod(x,y) local X9=math.abs(x) local e=math.min(W/2-X9,H-.2-y,y-bas(x)*.0) local d=y-bas(x) local m=0 if (e>.22 and e<.36) or (e>.46 and e<.52) or (d>.25 and d<.38) then m=1 end if m==0 and y>4.4 and y<9.2 then local h=mo.calice(x/2.1,(y-6.8)/2.3) if h>.05 then m=.4+.6*h end end if m==0 and y>9.4 and y<11.4 then for i=-1,1 do if mo.etoile((x-i*1.6)/.62,(y-10.5+.25*math.abs(i))/.62,8)>.04 then m=.9 end end end if m==0 and y>1.6 and y<4.2 then local h=mo.rinceau((y-3)/1.5,x/2.6) if h>.3 then m=.75*h end end return m end
+local zt=S.zd(o,W,H,1,function(x,yy) return S.tissu(x,yy,5,COULEUR,brod(x-W/2,H-yy),FIL) end)
+for s=-1,1,2 do local P={} local n=24 for i=0,n do P[i+1]={} local x=-W/2+W*i/n for j=0,9 do local y=S.mix(bas(x),H,j/9) local k=1-y/H local zz=.16*k*math.sin(x*2.2+.6)+.07*k*math.sin(x*4.7) P[i+1][j+1]=V3(x,y+.55,zz+s*.03) end end S.nappe(o,zt,P,{dehors=Z*s,lisse=.2,uv=function(i,j) local q=P[i][j] return (q.X+W/2)/W,1-(q.Y-.55)/H end}) end
+for i=0,30 do local x=-W/2+.1+i*(W-.2)/30 local y=bas(x)+.55 local zz=.16*math.sin(x*2.2+.6) S.tube(o,zm,{V3(x,y+.08,zz),V3(x+.02,y-.22,zz),V3(x,y-.42,zz)},.05,4) end
+S.poutre(o,B.long,V3(-3.35,13.35,0),V3(3.35,13.35,0),.3,.3,{B=B,ch=.09,nu=true}) for c=-1,1,2 do S.tour(o,zm,{{.0,0},{.17,.02},{.2,.1},{.12,.16},{.22,.28},{.18,.42},{.05,.52},{0,.55}},10,{tr=function(p) return V3(c*(3.18+p.Y*.76),13.35+p.X,p.Z) end,W=1.5,sens=c>0 and 1 or 1}) end for i=0,6 do local x=-2.75+i*2.75/3 S.boite(o,zt,V3(x,13.3,0),.26,.3,.22,{W=W,ch=.06}) end
+local L={V3(-2.9,13.45,0),V3(-1.4,13.72,0),V3(0,13.98,0),V3(1.4,13.72,0),V3(2.9,13.45,0)} S.tube(o,zm,L,.05,5)
+return {ref="I0358",pieces={{nom="Banniere",objet=o}}} end

@@ -12,7 +12,7 @@ function AS:CreateMeshPartAsync(m) local at={} return {mesh=m,at=at,SetAttribute
 function AS:CreateSurfaceAppearanceAsync(c) return {cartes=c} end
 game={GetService=function() return AS end}
 local function charge(f) local s=assert(lire(f),"absent : "..f) local fn,e=charger(s,f:match("[^/]+$")) if not fn then error(e,0) end return fn() end
-local S=charge(racine.."/Sculpteur.luau") for _,c in {"matieres","formes","motifs","macon","menuiserie","gothique","tour"} do if lire(racine.."/communs/"..c..".luau") then charge(racine.."/communs/"..c..".luau")(S) end end
+local S=charge(racine.."/Sculpteur.luau") for _,c in {"matieres","formes","motifs","macon","menuiserie","gothique","tour","modeles","etages","meubles"} do if lire(racine.."/communs/"..c..".luau") then charge(racine.."/communs/"..c..".luau")(S) end end
 local t0=horloge() local R=charge(racine.."/recettes/"..nom..".luau")
 if nom=="PorteReference" then local q=R(S,3.2,7.6,11) R={ref="PorteReference",pieces={{nom="Cadre",objet=q.cadre},{nom="Battant_gauche",objet=q.battant,pos=Vector3.new(-q.a,0,0)},{nom="Battant_droit",objet=q.battant,mir=Vector3.new(-1,1,1),pos=Vector3.new(q.a,0,0)}}} else R=R(S) end
 local t1=horloge() local out={} local tex={} local n=0 local mn,mx=Vector3.one*1e9,-Vector3.one*1e9 local tot=0 local bad=0

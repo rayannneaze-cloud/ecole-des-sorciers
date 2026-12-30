@@ -1,0 +1,2 @@
+-- Mur haut 2 : grand angle en equerre, contreforts et pinacle
+return function(S) return S.fab.mur({ref="E0330",W=23.4,H=13.6,D=15.2,g=147,coude=true,motif=S.motif.trefle,bas=3,ep=3.2,saf=2.0,bandes={{0,"socle",.45,1.8},{12.3,"corniche",.7,1.3}},contreforts={{x=-9.5,e={{.5,1.6,2.2},{.86,1.0,1.8}}},{x=-2,e={{.5,1.6,2.2},{.86,1.0,1.8}}}},niches={{xs={-7.2,-4.4,.6,3.4},y=2.6,l=1.05,h=6.4}},cote={dg=3,bandes={{0,"socle",.45,1.8},{12.3,"corniche",.7,1.3}},niches={{xs={-1.6,2},y=2.6,l=1.05,h=6.4}}},angle={w=4.6,h=-1.9,pin=3.9,kp=.5}}) end

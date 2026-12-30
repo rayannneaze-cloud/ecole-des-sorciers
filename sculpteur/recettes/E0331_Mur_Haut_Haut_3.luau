@@ -1,0 +1,2 @@
+-- Mur haut 3 : trois registres, frise de roses et medaillons
+return function(S) return S.fab.mur({ref="E0331",W=22.6,H=24,D=5.4,g=149,teinte="clair",motif=S.motif.fleur,bas=3,ep=3.8,bandes={{0,"socle",.6,2.2},{8,"larmier",.5,.8},{15.6,"larmier",.5,.8},{22.5,"corniche",.8,1.5}},medailles={{xs={-8.2,-2.75,2.75,8.2},y=12.2,r=1.9,n=24}},niches={{xs={-9.6,-6.4,-3.2,0,3.2,6.4,9.6},y=16.7,l=1.15,h=5.2}}}) end

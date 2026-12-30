@@ -1,0 +1,2 @@
+-- Etage 1 de la tour de l'Horloge : quatre grands cadrans de pierre, colonnettes d'angle
+return function(S) return S.fab.tour({ref="E0012",D=18.3,H=24,g=85,teinte="chaud",motif=S.motif.cadran,deb=1.15,pans=8,ep=2.1,socle={.7,1.8},bandes={{.26,"larmier",.5,.7},{.78,"tore",.5,.6},{1,"corniche",.85,1.3}},pilastres={n=8,t="colonne",r=.45,y0=.29,y1=.78,ph=math.pi/8},medailles={{n=4,y=.54,r=2.75,seg=30},{n=8,y=.86,r=.9},{n=8,y=.17,r=1.0,ph=0}},arcatures={{n=4,y=.32,l=1.4,h=.40,ph=math.pi/4}}}) end

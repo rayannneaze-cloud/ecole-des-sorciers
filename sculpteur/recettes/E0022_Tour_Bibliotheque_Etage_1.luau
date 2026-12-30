@@ -1,0 +1,2 @@
+-- Etage 1 de la tour de la Bibliotheque : tourelle fine a six colonnes engagees
+return function(S) return S.fab.tour({ref="E0022",D=12.8,H=24,g=91,teinte="gris",motif=S.motif.livre,deb=.95,ep=1.7,socle={.7,1.7},h=1.15,long=2.3,bandes={{.33,"tore",.4,.6},{.66,"tore",.4,.6},{1,"corniche",.8,1.3}},pilastres={n=6,t="colonne",r=.42,y0=.07,y1=.945,tb=2.6,f=5},medailles={{n=6,y=.205,r=1.2,ph=math.pi/6,seg=20},{n=6,y=.8,r=1.2,ph=math.pi/6,seg=20}},arcatures={{n=6,y=.37,l=1.15,h=.27,ph=math.pi/6}}}) end

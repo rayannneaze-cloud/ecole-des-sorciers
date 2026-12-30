@@ -1,0 +1,2 @@
+-- Mur haut 8 : quatre contreforts serres et chaperon
+return function(S) return S.fab.mur({ref="E0334",W=24,H=18.1,D=7.1,g=155,teinte="brun",motif=S.motif.chene,bas=4,ep=3.6,bandes={{0,"socle",.5,1.8},{16.8,"corniche",.7,1.3}},contreforts={{x=-9.6,e={{.5,2.8,2.2},{.86,1.4,1.8}}},{x=-3.2,e={{.5,2.8,2.2},{.86,1.4,1.8}}},{x=3.2,e={{.5,2.8,2.2},{.86,1.4,1.8}}},{x=9.6,e={{.5,2.8,2.2},{.86,1.4,1.8}}}},medailles={{xs={-6.4,0,6.4},y=11.6,r=1.6,n=22}}}) end

@@ -1,0 +1,2 @@
+-- Etage 2 de la tour de l'Horloge : arcature double tournante, frise de cadrans
+return function(S) return S.fab.tour({ref="E0013",D=19.5,H=23,g=87,teinte="chaud",motif=S.motif.cadran,deb=.95,ep=2.2,socle={.6,1.5},bandes={{.42,"larmier",.5,.7},{.83,"larmier",.5,.7},{1,"corniche",.75,1.2}},arcatures={{n=12,y=.09,l=1.35,h=.30},{n=12,y=.46,l=1.35,h=.34,ph=math.pi/12}},medailles={{n=12,y=.905,r=.75}}}) end

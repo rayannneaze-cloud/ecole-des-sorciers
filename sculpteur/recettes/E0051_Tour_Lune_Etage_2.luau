@@ -1,0 +1,2 @@
+-- Etage 2 de la tour de la Lune : dix pans, longues niches, etoiles
+return function(S) return S.fab.tour({ref="E0051",D=17.7,H=23,g=109,teinte="bleu",motif=S.motif.lune,deb=.9,ep=2.0,pans=10,socle={.6,1.5},bandes={{.75,"larmier",.45,.7},{1,"corniche",.75,1.2}},pilastres={n=10,t="colonne",r=.34,y0=.065,y1=.75,ph=math.pi/10,tb=4},arcatures={{n=10,y=.12,l=1.25,h=.55}},medailles={{n=10,y=.87,r=1.15,seg=18}}}) end

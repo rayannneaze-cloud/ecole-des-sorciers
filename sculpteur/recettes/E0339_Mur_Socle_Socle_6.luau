@@ -1,0 +1,2 @@
+-- Mur de soubassement 6 : arcs de fondation profonds sur piles
+return function(S) local V3=Vector3.new return S.fab.mur({ref="E0339",W=16,H=12.6,D=9.4,g=165,teinte="gris",motif=S.motif.montagne,bas=6,ep=3.4,h=1.5,long=2.9,bandes={{11.5,"corniche",.6,1.1}},contreforts={{x=-6.6,e={{.5,5.2,2.8},{.74,2.4,2.4}},m=1},{x=0,e={{.5,5.2,2.8},{.74,2.4,2.4}},m=1},{x=6.6,e={{.5,5.2,2.8},{.74,2.4,2.4}},m=1}},arcs={{x=-3.3,l=1.55,ys=4.2,y0=0},{x=3.3,l=1.55,ys=4.2,y0=0}}}) end

@@ -1,0 +1,2 @@
+-- Mur plein 3 : angle droit de rempart a tour d'angle carree
+return function(S) return S.fab.mur({ref="E0324",W=16,H=14.4,D=16,g=135,coude=true,motif=S.motif.vents,bas=3,ep=3,saf=.9,bandes={{0,"socle",.45,1.8},{8.4,"larmier",.45,.7},{13.3,"corniche",.6,1.1}},medailles={{xs={-3},y=10.9,r=1.3}},niches={{xs={-5,-1.2},y=2.8,l=1.1,h=4.8}},cote={dg=7,bandes={{0,"socle",.45,1.8},{8.4,"larmier",.45,.7},{13.3,"corniche",.6,1.1}},medailles={{xs={1},y=10.9,r=1.3}},niches={{xs={-1,3},y=2.8,l=1.1,h=4.8}}},angle={w=4.4,h=1.5}}) end
