@@ -1,0 +1,2 @@
+-- Toit de la tour de la Voliere : huit petites lucarnes-pigeonniers, chouette de bronze au sommet
+return function(S) local V3=Vector3.new local pi=math.pi local L={} for i=0,7 do L[i+1]={a=i*pi/4+pi/8,r=i%2==0 and 12.4 or 9.4,y=i%2==0 and 3.6 or 8.6,w=1.3,h=3.0,l=3} end return S.fab.toit({ref="E0116",R=16.7,H=29.6,g=37,ard="gris",motifl=S.motif.plume,he=2.2,hm=3.4,motif=function() return 0 end,lucarnes=L,sommet=function(o,zm,c) S.bete(o,zm,2,c-V3(0,.1,0),-Vector3.zAxis,3.3,"chouette",{pas=.14}) end,prof=function(k) return .75*(1-k)^1.05+.25*(1-k)^4 end}) end

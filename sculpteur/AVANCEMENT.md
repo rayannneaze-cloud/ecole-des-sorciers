@@ -1,6 +1,6 @@
 # Avancement
 
-**86 modèles faits sur 200.** Aperçus dans `apercus/`, modèles 3D dans `glb/` (à ouvrir dans Blender ou à importer dans Roblox Studio), code dans `recettes/`.
+**158 modèles faits sur 200.** Aperçus dans `apercus/`, modèles 3D dans `glb/` (à ouvrir dans Blender ou à importer dans Roblox Studio), code dans `recettes/`.
 
 ## À savoir
 - `Général` : tout a été vérifié sur images hors de Roblox. Il reste à exécuter les recettes dans Studio et à vérifier en jeu (éclairage, collisions).
@@ -97,7 +97,79 @@
 | E0337 | Mur_Socle_Socle_4 |
 | E0338 | Mur_Socle_Socle_5 |
 | E0339 | Mur_Socle_Socle_6 |
+| E0015 | Tour_Horloge_Porte |
+| E0025 | Tour_Bibliotheque_Porte |
+| E0044 | Tour_Heron_Porte |
+| E0053 | Tour_Lune_Porte |
+| E0063 | Tour_Chene_Porte |
+| E0073 | Tour_Cloches_Porte |
+| E0083 | Tour_Nord_Porte |
+| E0093 | Tour_Sud_Porte |
+| E0101 | Tour_Pont_Porte |
+| E0111 | Tour_Voliere_Porte |
+| E0121 | Tour_Potions_Porte |
+| E0139 | Tour_Guet_Porte |
+| E0149 | Tour_Vitraux_Porte |
+| E0158 | Tour_Musique_Porte |
+| E0167 | Tour_Ravin_Porte |
+| E0177 | Tour_Escaliers_Porte |
+| E0186 | Tour_Jumelle_Porte |
+| E0223 | Cloitre_Porte_jardin |
+| E0014 | Tour_Horloge_Fenetre |
+| E0024 | Tour_Bibliotheque_Fenetre |
+| E0034 | Tour_Direction_Fenetre |
+| E0043 | Tour_Heron_Fenetre |
+| E0052 | Tour_Lune_Fenetre |
+| E0062 | Tour_Chene_Fenetre |
+| E0072 | Tour_Cloches_Fenetre |
+| E0082 | Tour_Nord_Fenetre |
+| E0092 | Tour_Sud_Fenetre |
+| E0100 | Tour_Pont_Fenetre |
+| E0110 | Tour_Voliere_Fenetre |
+| E0120 | Tour_Potions_Fenetre |
+| E0129 | Tour_Botanique_Fenetre |
+| E0138 | Tour_Guet_Fenetre |
+| E0148 | Tour_Vitraux_Fenetre |
+| E0157 | Tour_Musique_Fenetre |
+| E0166 | Tour_Ravin_Fenetre |
+| E0176 | Tour_Escaliers_Fenetre |
+| E0020 | Tour_Horloge_Toit |
+| E0030 | Tour_Bibliotheque_Toit |
+| E0039 | Tour_Direction_Toit |
+| E0048 | Tour_Heron_Toit |
+| E0068 | Tour_Chene_Toit |
+| E0078 | Tour_Cloches_Toit |
+| E0088 | Tour_Nord_Toit |
+| E0096 | Tour_Sud_Toit |
+| E0106 | Tour_Pont_Toit |
+| E0116 | Tour_Voliere_Toit |
+| E0125 | Tour_Potions_Toit |
+| E0134 | Tour_Botanique_Toit |
+| E0144 | Tour_Guet_Toit |
+| E0009 | Tour_Astronomie_Couronne |
+| E0017 | Tour_Horloge_Corniche |
+| E0019 | Tour_Horloge_Couronne |
+| E0027 | Tour_Bibliotheque_Corniche |
+| E0029 | Tour_Bibliotheque_Couronne |
+| E0036 | Tour_Direction_Corniche |
+| E0038 | Tour_Direction_Couronne |
+| E0047 | Tour_Heron_Couronne |
+| E0055 | Tour_Lune_Corniche |
+| E0057 | Tour_Lune_Couronne |
+| E0065 | Tour_Chene_Corniche |
+| E0067 | Tour_Chene_Couronne |
+| E0075 | Tour_Cloches_Corniche |
+| E0077 | Tour_Cloches_Couronne |
+| E0085 | Tour_Nord_Corniche |
+| E0006 | Tour_Astronomie_Contrefort |
+| E0016 | Tour_Horloge_Contrefort |
+| E0026 | Tour_Bibliotheque_Contrefort |
+| E0035 | Tour_Direction_Contrefort |
+| E0045 | Tour_Heron_Contrefort |
+| E0054 | Tour_Lune_Contrefort |
+| E0064 | Tour_Chene_Contrefort |
+| E0074 | Tour_Cloches_Contrefort |
 
 ## Restants
 
-E0015 Tour_Horloge_Porte, E0025 Tour_Bibliotheque_Porte, E0044 Tour_Heron_Porte, E0053 Tour_Lune_Porte, E0063 Tour_Chene_Porte, E0073 Tour_Cloches_Porte, E0083 Tour_Nord_Porte, E0093 Tour_Sud_Porte, E0101 Tour_Pont_Porte, E0111 Tour_Voliere_Porte, E0121 Tour_Potions_Porte, E0139 Tour_Guet_Porte, E0149 Tour_Vitraux_Porte, E0158 Tour_Musique_Porte, E0167 Tour_Ravin_Porte, E0177 Tour_Escaliers_Porte, E0186 Tour_Jumelle_Porte, E0223 Cloitre_Porte_jardin, E0014 Tour_Horloge_Fenetre, E0024 Tour_Bibliotheque_Fenetre, E0034 Tour_Direction_Fenetre, E0043 Tour_Heron_Fenetre, E0052 Tour_Lune_Fenetre, E0062 Tour_Chene_Fenetre, E0072 Tour_Cloches_Fenetre, E0082 Tour_Nord_Fenetre, E0092 Tour_Sud_Fenetre, E0100 Tour_Pont_Fenetre, E0110 Tour_Voliere_Fenetre, E0120 Tour_Potions_Fenetre, E0129 Tour_Botanique_Fenetre, E0138 Tour_Guet_Fenetre, E0148 Tour_Vitraux_Fenetre, E0157 Tour_Musique_Fenetre, E0166 Tour_Ravin_Fenetre, E0176 Tour_Escaliers_Fenetre, E0020 Tour_Horloge_Toit, E0030 Tour_Bibliotheque_Toit, E0039 Tour_Direction_Toit, E0048 Tour_Heron_Toit, E0068 Tour_Chene_Toit, E0078 Tour_Cloches_Toit, E0088 Tour_Nord_Toit, E0096 Tour_Sud_Toit, E0106 Tour_Pont_Toit, E0116 Tour_Voliere_Toit, E0125 Tour_Potions_Toit, E0134 Tour_Botanique_Toit, E0144 Tour_Guet_Toit, E0009 Tour_Astronomie_Couronne, E0017 Tour_Horloge_Corniche, E0019 Tour_Horloge_Couronne, E0027 Tour_Bibliotheque_Corniche, E0029 Tour_Bibliotheque_Couronne, E0036 Tour_Direction_Corniche, E0038 Tour_Direction_Couronne, E0047 Tour_Heron_Couronne, E0055 Tour_Lune_Corniche, E0057 Tour_Lune_Couronne, E0065 Tour_Chene_Corniche, E0067 Tour_Chene_Couronne, E0075 Tour_Cloches_Corniche, E0077 Tour_Cloches_Couronne, E0085 Tour_Nord_Corniche, E0006 Tour_Astronomie_Contrefort, E0016 Tour_Horloge_Contrefort, E0026 Tour_Bibliotheque_Contrefort, E0035 Tour_Direction_Contrefort, E0045 Tour_Heron_Contrefort, E0054 Tour_Lune_Contrefort, E0064 Tour_Chene_Contrefort, E0074 Tour_Cloches_Contrefort, E0208 Cloitre_Arcade_simple, E0209 Cloitre_Arcade_double, E0210 Cloitre_Arcade_trefle, E0251 Porterie_Voute_passage, E0219 Cloitre_Dalle_rosette, E0262 Remparts_Chemin_ronde, I0345 GrandeSalle_Estrade, I0360 GrandeSalle_Poutre_ange, I0362 GrandeSalle_Arc_porte, I0387 Escaliers_Porte_double, I0365 Escaliers_Volee_droite, I0366 Escaliers_Volee_courbe, I0367 Escaliers_Palier, I0368 Escaliers_Vis, E0205 GrandeSalle_Marches, E0008 Tour_Astronomie_Balcon, E0018 Tour_Horloge_Balcon, E0028 Tour_Bibliotheque_Balcon, E0037 Tour_Direction_Balcon, E0046 Tour_Heron_Balcon, E0224 Viaduc_Pile_basse, E0225 Viaduc_Arc_pointu, E0226 Viaduc_Arc_ruine, E0227 Viaduc_Tympan, E0228 Viaduc_Clef_de_voute, I0342 GrandeSalle_Table_haute, I0357 GrandeSalle_Pupitre, I0386 Escaliers_Console, I0395 Bibliotheque_Table_lecture, I0409 Bibliotheque_Lutrin, I0415 Potions_Table_travail, I0397 Bibliotheque_Fauteuil_cuir, I0398 Bibliotheque_Tabouret_marches, I0431 Potions_Tabouret_potions, I0436 SalonNord_Canape, I0364 GrandeSalle_Dressoir, I0389 Bibliotheque_Etagere_haute, I0391 Bibliotheque_Etagere_chainee, I0347 GrandeSalle_Chenets, I0428 Potions_Four, E0252 Porterie_Torchere, I0396 Bibliotheque_Lampe_verte
+E0208 Cloitre_Arcade_simple, E0209 Cloitre_Arcade_double, E0210 Cloitre_Arcade_trefle, E0251 Porterie_Voute_passage, E0219 Cloitre_Dalle_rosette, E0262 Remparts_Chemin_ronde, I0345 GrandeSalle_Estrade, I0360 GrandeSalle_Poutre_ange, I0362 GrandeSalle_Arc_porte, I0387 Escaliers_Porte_double, I0365 Escaliers_Volee_droite, I0366 Escaliers_Volee_courbe, I0367 Escaliers_Palier, I0368 Escaliers_Vis, E0205 GrandeSalle_Marches, E0008 Tour_Astronomie_Balcon, E0018 Tour_Horloge_Balcon, E0028 Tour_Bibliotheque_Balcon, E0037 Tour_Direction_Balcon, E0046 Tour_Heron_Balcon, E0224 Viaduc_Pile_basse, E0225 Viaduc_Arc_pointu, E0226 Viaduc_Arc_ruine, E0227 Viaduc_Tympan, E0228 Viaduc_Clef_de_voute, I0342 GrandeSalle_Table_haute, I0357 GrandeSalle_Pupitre, I0386 Escaliers_Console, I0395 Bibliotheque_Table_lecture, I0409 Bibliotheque_Lutrin, I0415 Potions_Table_travail, I0397 Bibliotheque_Fauteuil_cuir, I0398 Bibliotheque_Tabouret_marches, I0431 Potions_Tabouret_potions, I0436 SalonNord_Canape, I0364 GrandeSalle_Dressoir, I0389 Bibliotheque_Etagere_haute, I0391 Bibliotheque_Etagere_chainee, I0347 GrandeSalle_Chenets, I0428 Potions_Four, E0252 Porterie_Torchere, I0396 Bibliotheque_Lampe_verte

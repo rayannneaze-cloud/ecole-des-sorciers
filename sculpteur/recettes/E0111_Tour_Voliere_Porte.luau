@@ -1,0 +1,2 @@
+-- Porte de la tour de la Voliere : deux chouettes de pierre veillent sur les impostes
+return function(S) local V3=Vector3.new return S.fab.porte({ref="E0111",W=9.6,H=14,D=2.2,g=219,teinte="gris",motif=S.motif.hibou,bois="gris",cadre={ordres=1,cle=S.motif.plume,larmier=false},plus=function(o,M,C) for c=-1,1,2 do S.boite(o,M.nu,V3(c*(C.a+1.0),C.ys+.12,C.zf-.12),.55,.14,.3,{M=M,ch=.05}) S.bete(o,M.nu,M.nw,V3(c*(C.a+1.0),C.ys+.28,C.zf-.02),-Vector3.zAxis,1.75,"chouette",{pas=.15}) end end,vantail={np=5}}) end

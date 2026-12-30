@@ -1,0 +1,2 @@
+-- Porte de la tour des Escaliers : spirales, traverses en diagonale
+return function(S) local V3=Vector3.new return S.fab.porte({ref="E0177",W=9.8,H=14,D=2.3,g=231,teinte="gris",motif=S.motif.spirale,cadre={ordres=2,cle=S.motif.spirale},vantail={rm=.95,ym=7.4,traverses={.08,.62},pent=0,ypent={}},plusb=function(b,B,C) local zc=(C.zl+C.zr)/2 local w=C.a for s=-1,1,2 do S.poutre(b,B.long,V3(-w+.5,1.05,zc+s*.17),V3(-.5,4.2,zc+s*.17),.12,.42,{B=B,up=V3(-.7,.7,0),ch=.03}) end end}) end

@@ -1,0 +1,2 @@
+-- Corniche de la tour des Cloches : seize baies aveugles, cloches en medaillon
+return function(S) local pi=math.pi return S.fab.corniche({ref="E0075",D=27,H=17.4,g=325,teinte="gris",motif=S.motif.cloche,hb=7.6,hc=2.6,n=24,stc=2,ha=1.2,hm=1.2,tore=true,medailles={{n=12,k=.5,r=1.15}},plus=function(o,M) for i=0,15 do local n=S.dir(i*pi/8) S.niche(o,M,n*11.08+Vector3.new(0,1.6,0),n,1.35,5.2,.32) end local Zs=S.zpr(o,M,S.PR.socle(.45,1.3),4,2) S.anneau(o,Zs,11.1,0,{}) end}) end

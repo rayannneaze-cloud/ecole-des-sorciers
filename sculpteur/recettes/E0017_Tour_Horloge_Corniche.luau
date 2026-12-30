@@ -1,0 +1,2 @@
+-- Corniche de la tour de l'Horloge : etage a grands cadrans entre deux rangs de consoles
+return function(S) local pi=math.pi return S.fab.corniche({ref="E0017",D=27,H=19.4,g=303,teinte="chaud",motif=S.motif.cadran,hb=8.6,hc=2.8,n=20,wc=1.1,ha=1.4,hm=1.3,tore=true,medb={n=8,y=4.4,r=2.6},medailles={{n=20,k=.5,r=.95}},plus=function(o,M,p) for i=0,7 do local a=(i+.5)*pi/4 S.lesene(o,M,a,11.1,1.5,.55,0,7.9,i) end local Zs=S.zpr(o,M,S.PR.socle(.5,1.4),4,2) S.anneau(o,Zs,11.1,0,{}) end}) end

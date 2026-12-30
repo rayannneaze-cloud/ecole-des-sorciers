@@ -1,0 +1,2 @@
+-- Porte de la tour du Pont : gable a crochets, arches sculptees, ebrasement profond
+return function(S) return S.fab.porte({ref="E0101",W=11.1,H=14,D=3.6,g=217,teinte="gris",motif=S.motif.pont,cadre={ordres=3,l=2.3,haut=2.6,zsaillie=.8},plus=function(o,M,C) local R=S.zrelief(o,S.mat(M),S.medaillon(S.motif.pont),1.6,1.6,.2,{dens=1.4}) S.gable(o,M,C,{h=13.2-C.ys-.7,w=C.a+C.l,y=C.ys+.6,R=R,r=.75,ky=.7,crochets=4,hf=1.0,z=C.zf-.3}) end,vantail={}}) end

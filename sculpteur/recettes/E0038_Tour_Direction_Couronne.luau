@@ -1,0 +1,2 @@
+-- Couronne de la tour de la Direction : chouettes de pierre sur les merlons d'angle
+return function(S) local V3=Vector3.new local pi=math.pi return S.fab.corniche({ref="E0038",nom="Couronne",D=28,H=12.7,g=313,teinte="gris",motif=S.motif.cle,hb=1.2,hc=2.2,n=24,hm=1,creneaux={n=16,h=1.8,plein=.6},medailles={{n=16,k=.45,r=.95,ph=pi/16}},plus=function(o,M,p) for i=0,3 do local a=i*pi/2 S.bete(o,M.nu,M.nw,S.dir(a)*(p.Rp-.65)+V3(0,10.25,0),S.dir(a),2.45,"chouette",{pas=.15}) end end}) end

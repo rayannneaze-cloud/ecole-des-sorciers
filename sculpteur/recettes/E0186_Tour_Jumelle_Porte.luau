@@ -1,0 +1,2 @@
+-- Porte de la tour Jumelle : deux croissants adosses, colonnettes jumelees
+return function(S) local V3=Vector3.new return S.fab.porte({ref="E0186",W=10.2,H=14,D=3,g=233,teinte="bleu",motif=S.motif.jumeaux,bois="sombre",cadre={ordres=1,cle=S.motif.jumeaux,zsaillie=.85,l=1.95,hsocle=1.4},plus=function(o,M,C) for c=-1,1,2 do for k=0,1 do S.colonne(o,M,V3(c*(C.a+.72+k*.72),1.3,C.zf-.28),C.ys-.6-1.3,.27,{leger=true,n=9,feuilles=5,tambour=3}) end S.boite(o,M.nu,V3(c*(C.a+1.08),1.2,C.zf-.25),.85,.12,.42,{M=M,ch=.04}) end end,vantail={style="chevrons",rm=.9}}) end

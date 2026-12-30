@@ -1,0 +1,2 @@
+-- Toit de la tour de l'Horloge : fleche carree a pans coupes, quatre lucarnes a cadran, cadran de bronze au sommet
+return function(S) local pi=math.pi local L={} for i=0,3 do L[i+1]={a=i*pi/2,r=8.6,y=4.4,w=1.7,h=4.4} end return S.fab.toit({ref="E0020",R=11.3,H=34,g=21,ard="gris",nc=8,motif=S.motif.cadran,motifl=S.motif.cadran,he=3,hm=3.2,lucarnes=L,prof=function(k) return .74*(1-k)+.26*(1-k)^5 end}) end

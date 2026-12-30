@@ -1,0 +1,2 @@
+-- Toit de la tour Botanique : cone vert, serre a deux verrieres, grande fleur de bronze
+return function(S) local pi=math.pi return S.fab.toit({ref="E0134",R=14.1,H=26.2,g=41,ard="vert",motif=function(x,y) return S.motif.fleur(x,y,8) end,motifl=S.motif.fleur,he=2.8,hm=3.6,pointe=1.5,lucarnes={{a=pi/2,r=16.1,y=3.2,w=2.3,h=4.8,l=8},{a=-pi/2,r=16.1,y=3.2,w=2.3,h=4.8,l=8},{a=0,r=10.4,y=5,w=1.5,h=3.4},{a=pi,r=10.4,y=5,w=1.5,h=3.4}},prof=function(k) return (1-k)^1.25*.85+.15*(1-k)^6 end}) end

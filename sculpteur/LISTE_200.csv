@@ -85,78 +85,78 @@ Ordre;Ref;Nom;Zone;Famille;Largeur_X;Hauteur_Y;Profondeur_Z;Matiere;Parties;Util
 84;E0337;Mur_Socle_Socle_4;Exterieur;Murs_Tours;16.0;13.8;6.6;Pierre;1;0;oui
 85;E0338;Mur_Socle_Socle_5;Exterieur;Murs_Tours;16.0;13.3;5.2;Pierre;1;0;oui
 86;E0339;Mur_Socle_Socle_6;Exterieur;Murs_Tours;16.0;12.6;9.4;Pierre;1;0;oui
-87;E0015;Tour_Horloge_Porte;Exterieur;Portes_Grilles;10.7;14.0;3.2;Pierre_bois;cadre+2 battants;0;
-88;E0025;Tour_Bibliotheque_Porte;Exterieur;Portes_Grilles;9.5;14.0;2.0;Pierre_bois;cadre+2 battants;0;
-89;E0044;Tour_Heron_Porte;Exterieur;Portes_Grilles;9.0;14.0;2.4;Pierre_bois;cadre+2 battants;0;
-90;E0053;Tour_Lune_Porte;Exterieur;Portes_Grilles;11.9;14.0;2.2;Pierre_bois;cadre+2 battants;0;
-91;E0063;Tour_Chene_Porte;Exterieur;Portes_Grilles;10.4;14.0;2.7;Pierre_bois;cadre+2 battants;0;
-92;E0073;Tour_Cloches_Porte;Exterieur;Portes_Grilles;10.1;14.0;2.7;Pierre_bois;cadre+2 battants;0;
-93;E0083;Tour_Nord_Porte;Exterieur;Portes_Grilles;10.0;14.0;2.8;Pierre_bois;cadre+2 battants;0;
-94;E0093;Tour_Sud_Porte;Exterieur;Portes_Grilles;9.8;14.0;2.2;Pierre_bois;cadre+2 battants;0;
-95;E0101;Tour_Pont_Porte;Exterieur;Portes_Grilles;11.1;14.0;3.6;Pierre_bois;cadre+2 battants;0;
-96;E0111;Tour_Voliere_Porte;Exterieur;Portes_Grilles;9.6;14.0;2.2;Pierre_bois;cadre+2 battants;0;
-97;E0121;Tour_Potions_Porte;Exterieur;Portes_Grilles;10.2;14.0;2.7;Pierre_bois;cadre+2 battants;0;
-98;E0139;Tour_Guet_Porte;Exterieur;Portes_Grilles;10.1;14.0;2.6;Pierre_bois;cadre+2 battants;0;
-99;E0149;Tour_Vitraux_Porte;Exterieur;Portes_Grilles;9.4;14.0;2.0;Pierre_bois;cadre+2 battants;0;
-100;E0158;Tour_Musique_Porte;Exterieur;Portes_Grilles;9.6;14.0;2.0;Pierre_bois;cadre+2 battants;0;
-101;E0167;Tour_Ravin_Porte;Exterieur;Portes_Grilles;9.4;14.0;2.9;Pierre_bois;cadre+2 battants;0;
-102;E0177;Tour_Escaliers_Porte;Exterieur;Portes_Grilles;9.8;14.0;2.3;Pierre_bois;cadre+2 battants;0;
-103;E0186;Tour_Jumelle_Porte;Exterieur;Portes_Grilles;10.2;14.0;3.0;Pierre_bois;cadre+2 battants;0;
-104;E0223;Cloitre_Porte_jardin;Exterieur;Portes_Grilles;9.4;10.4;2.0;Pierre_bois;cadre+2 battants;0;
-105;E0014;Tour_Horloge_Fenetre;Exterieur;Fenetres_Vitraux;11.0;13.0;2.8;Pierre_vitrail;cadre+2 battants;0;
-106;E0024;Tour_Bibliotheque_Fenetre;Exterieur;Fenetres_Vitraux;7.0;13.0;1.9;Pierre_vitrail;cadre+2 battants;0;
-107;E0034;Tour_Direction_Fenetre;Exterieur;Fenetres_Vitraux;8.7;13.0;3.0;Pierre_vitrail;cadre+2 battants;0;
-108;E0043;Tour_Heron_Fenetre;Exterieur;Fenetres_Vitraux;8.0;13.0;1.9;Pierre_vitrail;cadre+2 battants;0;
-109;E0052;Tour_Lune_Fenetre;Exterieur;Fenetres_Vitraux;9.0;13.0;2.4;Pierre_vitrail;cadre+2 battants;0;
-110;E0062;Tour_Chene_Fenetre;Exterieur;Fenetres_Vitraux;8.5;13.0;1.8;Pierre_vitrail;cadre+2 battants;0;
-111;E0072;Tour_Cloches_Fenetre;Exterieur;Fenetres_Vitraux;9.2;12.6;2.4;Pierre_vitrail;cadre+2 battants;0;
-112;E0082;Tour_Nord_Fenetre;Exterieur;Fenetres_Vitraux;11.0;13.0;3.4;Pierre_vitrail;cadre+2 battants;0;
-113;E0092;Tour_Sud_Fenetre;Exterieur;Fenetres_Vitraux;8.0;13.0;1.6;Pierre_vitrail;cadre+2 battants;0;
-114;E0100;Tour_Pont_Fenetre;Exterieur;Fenetres_Vitraux;8.0;13.0;2.9;Pierre_vitrail;cadre+2 battants;0;
-115;E0110;Tour_Voliere_Fenetre;Exterieur;Fenetres_Vitraux;8.5;13.0;1.7;Pierre_vitrail;cadre+2 battants;0;
-116;E0120;Tour_Potions_Fenetre;Exterieur;Fenetres_Vitraux;10.7;13.0;2.4;Pierre_vitrail;cadre+2 battants;0;
-117;E0129;Tour_Botanique_Fenetre;Exterieur;Fenetres_Vitraux;7.6;13.0;1.6;Pierre_vitrail;cadre+2 battants;0;
-118;E0138;Tour_Guet_Fenetre;Exterieur;Fenetres_Vitraux;10.2;13.0;3.5;Pierre_vitrail;cadre+2 battants;0;
-119;E0148;Tour_Vitraux_Fenetre;Exterieur;Fenetres_Vitraux;7.6;13.0;1.9;Pierre_vitrail;cadre+2 battants;0;
-120;E0157;Tour_Musique_Fenetre;Exterieur;Fenetres_Vitraux;8.6;13.0;2.3;Pierre_vitrail;cadre+2 battants;0;
-121;E0166;Tour_Ravin_Fenetre;Exterieur;Fenetres_Vitraux;9.1;13.0;1.9;Pierre_vitrail;cadre+2 battants;0;
-122;E0176;Tour_Escaliers_Fenetre;Exterieur;Fenetres_Vitraux;9.3;13.0;2.4;Pierre_vitrail;cadre+2 battants;0;
-123;E0020;Tour_Horloge_Toit;Exterieur;Toits_Cheminees;22.4;34.0;22.3;Ardoise;1;0;
-124;E0030;Tour_Bibliotheque_Toit;Exterieur;Toits_Cheminees;33.9;25.1;34.0;Ardoise;1;0;
-125;E0039;Tour_Direction_Toit;Exterieur;Toits_Cheminees;9.0;34.0;9.0;Ardoise;1;0;
-126;E0048;Tour_Heron_Toit;Exterieur;Toits_Cheminees;25.1;34.0;25.1;Ardoise;1;0;
-127;E0068;Tour_Chene_Toit;Exterieur;Toits_Cheminees;34.0;25.7;26.4;Ardoise;1;0;
-128;E0078;Tour_Cloches_Toit;Exterieur;Toits_Cheminees;19.8;34.0;19.9;Ardoise;1;0;
-129;E0088;Tour_Nord_Toit;Exterieur;Toits_Cheminees;34.0;25.9;23.0;Ardoise;1;0;
-130;E0096;Tour_Sud_Toit;Exterieur;Toits_Cheminees;34.0;23.0;33.9;Ardoise;1;0;
-131;E0106;Tour_Pont_Toit;Exterieur;Toits_Cheminees;34.0;21.6;28.2;Ardoise;1;0;
-132;E0116;Tour_Voliere_Toit;Exterieur;Toits_Cheminees;34.0;29.6;33.7;Ardoise;1;0;
-133;E0125;Tour_Potions_Toit;Exterieur;Toits_Cheminees;34.0;25.1;27.2;Ardoise;1;0;
-134;E0134;Tour_Botanique_Toit;Exterieur;Toits_Cheminees;34.0;26.2;28.5;Ardoise;1;0;
-135;E0144;Tour_Guet_Toit;Exterieur;Toits_Cheminees;34.0;22.9;29.0;Ardoise;1;0;
-136;E0009;Tour_Astronomie_Couronne;Exterieur;Creneaux_Corniches_Balustrades;28.0;12.6;28.0;Pierre;1;0;
-137;E0017;Tour_Horloge_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;19.4;26.7;Pierre;1;0;
-138;E0019;Tour_Horloge_Couronne;Exterieur;Creneaux_Corniches_Balustrades;27.8;10.8;28.0;Pierre;1;0;
-139;E0027;Tour_Bibliotheque_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;7.5;27.0;Pierre;1;0;
-140;E0029;Tour_Bibliotheque_Couronne;Exterieur;Creneaux_Corniches_Balustrades;27.7;14.2;28.0;Pierre;1;0;
-141;E0036;Tour_Direction_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;14.0;27.0;Pierre;1;0;
-142;E0038;Tour_Direction_Couronne;Exterieur;Creneaux_Corniches_Balustrades;28.0;12.7;28.0;Pierre;1;0;
-143;E0047;Tour_Heron_Couronne;Exterieur;Creneaux_Corniches_Balustrades;28.0;12.8;28.0;Pierre;1;0;
-144;E0055;Tour_Lune_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;20.4;27.0;Pierre;1;0;
-145;E0057;Tour_Lune_Couronne;Exterieur;Creneaux_Corniches_Balustrades;28.0;13.1;28.0;Pierre;1;0;
-146;E0065;Tour_Chene_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;24.1;21.0;Bois;1;0;
-147;E0067;Tour_Chene_Couronne;Exterieur;Creneaux_Corniches_Balustrades;27.9;10.1;28.0;Bois;1;0;
-148;E0075;Tour_Cloches_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;17.4;26.7;Pierre;1;0;
-149;E0077;Tour_Cloches_Couronne;Exterieur;Creneaux_Corniches_Balustrades;28.0;12.9;27.9;Pierre;1;0;
-150;E0085;Tour_Nord_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;9.2;27.0;Pierre;1;0;
-151;E0006;Tour_Astronomie_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;8.3;19.0;8.3;Pierre;1;0;
-152;E0016;Tour_Horloge_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;6.4;19.0;6.4;Pierre;1;0;
-153;E0026;Tour_Bibliotheque_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;8.5;19.0;8.6;Pierre;1;0;
-154;E0035;Tour_Direction_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;7.0;19.0;7.0;Pierre;1;0;
-155;E0045;Tour_Heron_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;8.2;19.0;8.2;Pierre;1;0;
-156;E0054;Tour_Lune_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;9.7;19.0;9.0;Pierre;1;0;
-157;E0064;Tour_Chene_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;7.4;19.0;7.4;Bois;1;0;
-158;E0074;Tour_Cloches_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;7.8;19.0;7.8;Pierre;1;0;
+87;E0015;Tour_Horloge_Porte;Exterieur;Portes_Grilles;10.7;14.0;3.2;Pierre_bois;cadre+2 battants;0;oui
+88;E0025;Tour_Bibliotheque_Porte;Exterieur;Portes_Grilles;9.5;14.0;2.0;Pierre_bois;cadre+2 battants;0;oui
+89;E0044;Tour_Heron_Porte;Exterieur;Portes_Grilles;9.0;14.0;2.4;Pierre_bois;cadre+2 battants;0;oui
+90;E0053;Tour_Lune_Porte;Exterieur;Portes_Grilles;11.9;14.0;2.2;Pierre_bois;cadre+2 battants;0;oui
+91;E0063;Tour_Chene_Porte;Exterieur;Portes_Grilles;10.4;14.0;2.7;Pierre_bois;cadre+2 battants;0;oui
+92;E0073;Tour_Cloches_Porte;Exterieur;Portes_Grilles;10.1;14.0;2.7;Pierre_bois;cadre+2 battants;0;oui
+93;E0083;Tour_Nord_Porte;Exterieur;Portes_Grilles;10.0;14.0;2.8;Pierre_bois;cadre+2 battants;0;oui
+94;E0093;Tour_Sud_Porte;Exterieur;Portes_Grilles;9.8;14.0;2.2;Pierre_bois;cadre+2 battants;0;oui
+95;E0101;Tour_Pont_Porte;Exterieur;Portes_Grilles;11.1;14.0;3.6;Pierre_bois;cadre+2 battants;0;oui
+96;E0111;Tour_Voliere_Porte;Exterieur;Portes_Grilles;9.6;14.0;2.2;Pierre_bois;cadre+2 battants;0;oui
+97;E0121;Tour_Potions_Porte;Exterieur;Portes_Grilles;10.2;14.0;2.7;Pierre_bois;cadre+2 battants;0;oui
+98;E0139;Tour_Guet_Porte;Exterieur;Portes_Grilles;10.1;14.0;2.6;Pierre_bois;cadre+2 battants;0;oui
+99;E0149;Tour_Vitraux_Porte;Exterieur;Portes_Grilles;9.4;14.0;2.0;Pierre_bois;cadre+2 battants;0;oui
+100;E0158;Tour_Musique_Porte;Exterieur;Portes_Grilles;9.6;14.0;2.0;Pierre_bois;cadre+2 battants;0;oui
+101;E0167;Tour_Ravin_Porte;Exterieur;Portes_Grilles;9.4;14.0;2.9;Pierre_bois;cadre+2 battants;0;oui
+102;E0177;Tour_Escaliers_Porte;Exterieur;Portes_Grilles;9.8;14.0;2.3;Pierre_bois;cadre+2 battants;0;oui
+103;E0186;Tour_Jumelle_Porte;Exterieur;Portes_Grilles;10.2;14.0;3.0;Pierre_bois;cadre+2 battants;0;oui
+104;E0223;Cloitre_Porte_jardin;Exterieur;Portes_Grilles;9.4;10.4;2.0;Pierre_bois;cadre+2 battants;0;oui
+105;E0014;Tour_Horloge_Fenetre;Exterieur;Fenetres_Vitraux;11.0;13.0;2.8;Pierre_vitrail;cadre+2 battants;0;oui
+106;E0024;Tour_Bibliotheque_Fenetre;Exterieur;Fenetres_Vitraux;7.0;13.0;1.9;Pierre_vitrail;cadre+2 battants;0;oui
+107;E0034;Tour_Direction_Fenetre;Exterieur;Fenetres_Vitraux;8.7;13.0;3.0;Pierre_vitrail;cadre+2 battants;0;oui
+108;E0043;Tour_Heron_Fenetre;Exterieur;Fenetres_Vitraux;8.0;13.0;1.9;Pierre_vitrail;cadre+2 battants;0;oui
+109;E0052;Tour_Lune_Fenetre;Exterieur;Fenetres_Vitraux;9.0;13.0;2.4;Pierre_vitrail;cadre+2 battants;0;oui
+110;E0062;Tour_Chene_Fenetre;Exterieur;Fenetres_Vitraux;8.5;13.0;1.8;Pierre_vitrail;cadre+2 battants;0;oui
+111;E0072;Tour_Cloches_Fenetre;Exterieur;Fenetres_Vitraux;9.2;12.6;2.4;Pierre_vitrail;cadre+2 battants;0;oui
+112;E0082;Tour_Nord_Fenetre;Exterieur;Fenetres_Vitraux;11.0;13.0;3.4;Pierre_vitrail;cadre+2 battants;0;oui
+113;E0092;Tour_Sud_Fenetre;Exterieur;Fenetres_Vitraux;8.0;13.0;1.6;Pierre_vitrail;cadre+2 battants;0;oui
+114;E0100;Tour_Pont_Fenetre;Exterieur;Fenetres_Vitraux;8.0;13.0;2.9;Pierre_vitrail;cadre+2 battants;0;oui
+115;E0110;Tour_Voliere_Fenetre;Exterieur;Fenetres_Vitraux;8.5;13.0;1.7;Pierre_vitrail;cadre+2 battants;0;oui
+116;E0120;Tour_Potions_Fenetre;Exterieur;Fenetres_Vitraux;10.7;13.0;2.4;Pierre_vitrail;cadre+2 battants;0;oui
+117;E0129;Tour_Botanique_Fenetre;Exterieur;Fenetres_Vitraux;7.6;13.0;1.6;Pierre_vitrail;cadre+2 battants;0;oui
+118;E0138;Tour_Guet_Fenetre;Exterieur;Fenetres_Vitraux;10.2;13.0;3.5;Pierre_vitrail;cadre+2 battants;0;oui
+119;E0148;Tour_Vitraux_Fenetre;Exterieur;Fenetres_Vitraux;7.6;13.0;1.9;Pierre_vitrail;cadre+2 battants;0;oui
+120;E0157;Tour_Musique_Fenetre;Exterieur;Fenetres_Vitraux;8.6;13.0;2.3;Pierre_vitrail;cadre+2 battants;0;oui
+121;E0166;Tour_Ravin_Fenetre;Exterieur;Fenetres_Vitraux;9.1;13.0;1.9;Pierre_vitrail;cadre+2 battants;0;oui
+122;E0176;Tour_Escaliers_Fenetre;Exterieur;Fenetres_Vitraux;9.3;13.0;2.4;Pierre_vitrail;cadre+2 battants;0;oui
+123;E0020;Tour_Horloge_Toit;Exterieur;Toits_Cheminees;22.4;34.0;22.3;Ardoise;1;0;oui
+124;E0030;Tour_Bibliotheque_Toit;Exterieur;Toits_Cheminees;33.9;25.1;34.0;Ardoise;1;0;oui
+125;E0039;Tour_Direction_Toit;Exterieur;Toits_Cheminees;9.0;34.0;9.0;Ardoise;1;0;oui
+126;E0048;Tour_Heron_Toit;Exterieur;Toits_Cheminees;25.1;34.0;25.1;Ardoise;1;0;oui
+127;E0068;Tour_Chene_Toit;Exterieur;Toits_Cheminees;34.0;25.7;26.4;Ardoise;1;0;oui
+128;E0078;Tour_Cloches_Toit;Exterieur;Toits_Cheminees;19.8;34.0;19.9;Ardoise;1;0;oui
+129;E0088;Tour_Nord_Toit;Exterieur;Toits_Cheminees;34.0;25.9;23.0;Ardoise;1;0;oui
+130;E0096;Tour_Sud_Toit;Exterieur;Toits_Cheminees;34.0;23.0;33.9;Ardoise;1;0;oui
+131;E0106;Tour_Pont_Toit;Exterieur;Toits_Cheminees;34.0;21.6;28.2;Ardoise;1;0;oui
+132;E0116;Tour_Voliere_Toit;Exterieur;Toits_Cheminees;34.0;29.6;33.7;Ardoise;1;0;oui
+133;E0125;Tour_Potions_Toit;Exterieur;Toits_Cheminees;34.0;25.1;27.2;Ardoise;1;0;oui
+134;E0134;Tour_Botanique_Toit;Exterieur;Toits_Cheminees;34.0;26.2;28.5;Ardoise;1;0;oui
+135;E0144;Tour_Guet_Toit;Exterieur;Toits_Cheminees;34.0;22.9;29.0;Ardoise;1;0;oui
+136;E0009;Tour_Astronomie_Couronne;Exterieur;Creneaux_Corniches_Balustrades;28.0;12.6;28.0;Pierre;1;0;oui
+137;E0017;Tour_Horloge_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;19.4;26.7;Pierre;1;0;oui
+138;E0019;Tour_Horloge_Couronne;Exterieur;Creneaux_Corniches_Balustrades;27.8;10.8;28.0;Pierre;1;0;oui
+139;E0027;Tour_Bibliotheque_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;7.5;27.0;Pierre;1;0;oui
+140;E0029;Tour_Bibliotheque_Couronne;Exterieur;Creneaux_Corniches_Balustrades;27.7;14.2;28.0;Pierre;1;0;oui
+141;E0036;Tour_Direction_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;14.0;27.0;Pierre;1;0;oui
+142;E0038;Tour_Direction_Couronne;Exterieur;Creneaux_Corniches_Balustrades;28.0;12.7;28.0;Pierre;1;0;oui
+143;E0047;Tour_Heron_Couronne;Exterieur;Creneaux_Corniches_Balustrades;28.0;12.8;28.0;Pierre;1;0;oui
+144;E0055;Tour_Lune_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;20.4;27.0;Pierre;1;0;oui
+145;E0057;Tour_Lune_Couronne;Exterieur;Creneaux_Corniches_Balustrades;28.0;13.1;28.0;Pierre;1;0;oui
+146;E0065;Tour_Chene_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;24.1;21.0;Bois;1;0;oui
+147;E0067;Tour_Chene_Couronne;Exterieur;Creneaux_Corniches_Balustrades;27.9;10.1;28.0;Bois;1;0;oui
+148;E0075;Tour_Cloches_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;17.4;26.7;Pierre;1;0;oui
+149;E0077;Tour_Cloches_Couronne;Exterieur;Creneaux_Corniches_Balustrades;28.0;12.9;27.9;Pierre;1;0;oui
+150;E0085;Tour_Nord_Corniche;Exterieur;Creneaux_Corniches_Balustrades;27.0;9.2;27.0;Pierre;1;0;oui
+151;E0006;Tour_Astronomie_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;8.3;19.0;8.3;Pierre;1;0;oui
+152;E0016;Tour_Horloge_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;6.4;19.0;6.4;Pierre;1;0;oui
+153;E0026;Tour_Bibliotheque_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;8.5;19.0;8.6;Pierre;1;0;oui
+154;E0035;Tour_Direction_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;7.0;19.0;7.0;Pierre;1;0;oui
+155;E0045;Tour_Heron_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;8.2;19.0;8.2;Pierre;1;0;oui
+156;E0054;Tour_Lune_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;9.7;19.0;9.0;Pierre;1;0;oui
+157;E0064;Tour_Chene_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;7.4;19.0;7.4;Bois;1;0;oui
+158;E0074;Tour_Cloches_Contrefort;Exterieur;Colonnes_Contreforts_Ornements;7.8;19.0;7.8;Pierre;1;0;oui
 159;E0208;Cloitre_Arcade_simple;Exterieur;Arches_Voutes;10.2;13.0;2.9;Pierre;1;0;
 160;E0209;Cloitre_Arcade_double;Exterieur;Arches_Voutes;12.1;15.0;4.0;Pierre;1;0;
 161;E0210;Cloitre_Arcade_trefle;Exterieur;Arches_Voutes;17.4;18.0;8.6;Pierre;1;0;

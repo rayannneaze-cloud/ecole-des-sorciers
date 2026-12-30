@@ -1,0 +1,2 @@
+-- Porte de la tour du Ravin : corbeaux perches, pierre noire et bois fendu
+return function(S) local V3=Vector3.new return S.fab.porte({ref="E0167",W=9.4,H=14,D=2.9,g=229,teinte="sombre",motif=S.motif.corbeau,bois="noir",cadre={ordres=2,cle=S.motif.montagne,zsaillie=.75,haut=.0},plus=function(o,M,C) for c=-1,1,2 do S.bete(o,M.nu,M.nw,V3(c*(C.a+.75),C.ys+.02,C.zf-.2),V3(-c*.6,0,-.8).Unit,1.5,"corbeau",{pas=.15}) end end,vantail={np=3,rm=.85}}) end

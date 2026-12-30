@@ -1,0 +1,2 @@
+-- Couronne de la tour du Chene : garde-corps de bois sculpte sur consoles de pierre
+return function(S) local V3=Vector3.new local Y=Vector3.yAxis local pi=math.pi return S.fab.corniche({ref="E0067",nom="Couronne",D=27.9,H=10.1,g=323,teinte="brun",motif=S.motif.chene,hb=1.4,hc=2.2,n=24,hm=1.0,creneaux=nil,plus=function(o,M,p) end,epp=1.2,medailles={{n=12,k=.45,r=1.1}},pinacles={n=8,ph=pi/8,w=1.5,hs=3.2,r=.62,y=5.5,cr=2}}) end

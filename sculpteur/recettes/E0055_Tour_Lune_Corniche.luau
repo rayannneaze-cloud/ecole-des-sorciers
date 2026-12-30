@@ -1,0 +1,2 @@
+-- Corniche de la tour de la Lune : haut tambour a grands croissants
+return function(S) local pi=math.pi return S.fab.corniche({ref="E0055",D=27,H=20.4,g=317,teinte="bleu",motif=S.motif.lune,hb=10.4,hc=2.8,n=24,ha=1.3,hm=1.3,tore=true,medb={n=8,y=5.2,r=2.3},medailles={{n=16,k=.5,r=1.05}},plus=function(o,M) local Zs=S.zpr(o,M,S.PR.socle(.5,1.6),4,2) S.anneau(o,Zs,11.1,0,{}) for i=0,7 do S.niche(o,M,S.dir((i+.5)*pi/4)*11.08+Vector3.new(0,2.4,0),S.dir((i+.5)*pi/4),1.2,6.6,.3) end end}) end
