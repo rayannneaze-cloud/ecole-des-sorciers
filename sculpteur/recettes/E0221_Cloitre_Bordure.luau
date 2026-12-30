@@ -1,0 +1,4 @@
+-- Bordure de jardin du cloitre : quatre blocs chanfreines, dos bombe, lierre sculpte sur les deux faces
+return function(S) local V3=Vector3.new local X,Y,Z=Vector3.xAxis,Vector3.yAxis,Vector3.zAxis local o,M=S.atelier("vert",{nb=1,nbas=1,nu=3,graine=8,mousse=.42}) local g={{-.80,0},{-.80,.62},{-.62,.80},{-.56,2.0},{-.7,2.12},{-.7,2.32},{-.36,2.62},{0,2.7},{.36,2.62},{.7,2.32},{.7,2.12},{.56,2.0},{.62,.80},{.80,.62},{.80,0},{-.8,0}} local Zb=S.zpr(o,M,g,2.5,3,{coeur={0,1.2},dens=1}) S.barre(o,M,Zb,V3(0,0,-5),V3(0,0,5),X,Y,{long=2.5,grain=.03,jeu=.05})
+local R=S.zrelief(o,S.mat(M),function(x,y) return S.motif.lierre(y,x) end,2,1,.13,{dens=1.6}) for i=0,3 do for s=-1,1,2 do S.relief(o,R,function(a,b,d) return V3(s*(.61+d),1.4+b*1.0,-3.75+i*2.5+a*s*1.05) end,{n=12,m=6,dehors=X*s,bord=.05}) end end
+return {ref="E0221",pieces={{nom="Bordure",objet=o}}} end

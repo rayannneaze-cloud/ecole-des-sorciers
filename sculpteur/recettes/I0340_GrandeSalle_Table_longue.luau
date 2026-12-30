@@ -1,0 +1,6 @@
+-- Table longue de refectoire : plateau de six planches, pieds a bulbe, traverse basse. Hauteur utile 3,25 (la liste disait 8,5)
+return function(S) local V3=Vector3.new local X,Y,Z=Vector3.xAxis,Vector3.yAxis,Vector3.zAxis local o=S.nouveau() local B=S.boiserie(o,"sombre",{nb=6,h=9,lh=8,lw=.95}) local zm=S.metaux(o,"fer",2,1) local function bo(x,y,z,a,b,c,op) op=op or {} op.B=B op.ch=op.ch or .05 S.boite(o,B.long,V3(x,y,z),a,b,c,op) end
+for k=0,4 do for i=0,2 do local l={7.4,9,7.6} if k%2==1 then l={9.2,7,7.8} end local x0=-12 for q=1,i do x0+=l[q] end bo(x0+l[i+1]/2,3.12,-1.84+k*.92,l[i+1]/2-.005,.13,.455,{g=i*3+k*7,grain=.012}) end end for s=-1,1,2 do bo(s*11.86,3.12,0,.16,.16,2.36,{ch=.06}) end
+for s=-1,1,2 do bo(0,2.72,s*1.75,10.9,.27,.1) for i=0,14 do S.tourne(o,B,{{.0,2.18},{.1,2.24},{.14,2.36},{.08,2.46}},6,V3(-10.5+i*1.5,0,s*1.75)) end end
+for i=0,3 do local x=-10.2+i*6.8 bo(x,.2,0,.42,.2,2.0,{ch=.1}) bo(x,2.82,0,.34,.17,1.95) for s=-1,1,2 do bo(x,.62,s*1.35,.34,.24,.34) S.tourne(o,B,S.profil(S.PIED.bulbe,2.0,.46,.82),12,V3(x,0,s*1.35)) S.boule(o,zm,V3(x,.2,s*2.0),Z*s,.09,{n=6}) end end bo(0,.62,0,10.5,.17,.2,{ch=.06}) for i=0,3 do bo(-10.2+i*6.8,.62,0,.2,.2,1.2) end
+return {ref="I0340",pieces={{nom="Table",objet=o}},vues={{V3(-7,4.6,-8),V3(-9,1.7,0)}}} end
