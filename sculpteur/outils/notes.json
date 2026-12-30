@@ -1,2 +1,12 @@
-{"Général":"tout a été vérifié sur images hors de Roblox. Il reste à exécuter les recettes dans Studio et à vérifier en jeu (éclairage, collisions).",
-"I0341":"banc : la liste donnait 13,6 de haut, fait à 4,6 avec une assise à 1,85.","I0340":"table : la liste donnait 8,5 de haut, faite à 3,25 et 4,7 de large pour rester à l'échelle du personnage."}
+{"Vérification":"chaque modèle a été regardé sur image, et `outils/trous.js` a cherché les trous sous 14 angles. Le pire cas restant montre environ 2 % de dos de faces, surtout vu de dessous (lustre, bas des toits).",
+"Pas encore fait":"rien n'a été ouvert dans Roblox Studio. À vérifier là-bas : lumière, collisions, vitesse. `outils/DansStudio.luau` doit exécuter une recette dans Studio, il n'a pas été testé.",
+"Import simple":"les fichiers `glb/` s'importent avec l'importateur 3D de Studio (1 unité = 1 stud).",
+"Poids":"en moyenne 11 000 triangles par modèle, au-dessus de la cible de 2 000 à 9 000. Les tours, couronnes et le portail (34 000 en trois pièces) sont les plus lourds. Aucune pièce ne dépasse 20 000.",
+"Tours":"les étages sont pleins par défaut. Pour percer une porte ou une fenêtre, remplir `OUVERTURES` (E0001, E0002, E0032) ou ajouter `ouvertures` dans la recette ; cela ne marche que pour les tours rondes et n'a pas été essayé.",
+"I0341":"banc : 4,6 de haut au lieu de 13,6, assise à 1,85.",
+"I0340":"table longue : 3,25 de haut et 4,7 de large au lieu de 8,5 et 11,3.",
+"I0342":"table haute : 3,4 de haut au lieu de 22, et 4,6 de profondeur au lieu de 15,1.",
+"I0530, I0395, I0415":"tables : plateau ramené à 3,3 ou 3,4 de haut ; les objets posés dessus comptent dans la hauteur totale.",
+"E0225":"arche du viaduc : 9,3 de large au lieu de 30, pour se raccorder à l'arche ruinée E0226.",
+"I0360":"poutre à la figure ailée : visage simple, le modèle le moins fin de la série.",
+"E0065":"corniche de la tour du Chêne : ronde (27,8 x 27,8) au lieu de 27 x 21, pour s'ajuster à la tour."}

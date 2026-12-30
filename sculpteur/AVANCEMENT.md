@@ -1,11 +1,20 @@
 # Avancement
 
-**158 modèles faits sur 200.** Aperçus dans `apercus/`, modèles 3D dans `glb/` (à ouvrir dans Blender ou à importer dans Roblox Studio), code dans `recettes/`.
+**200 modèles faits sur 200.** Aperçus dans `apercus/`, modèles 3D dans `glb/` (à ouvrir dans Blender ou à importer dans Roblox Studio), code dans `recettes/`.
 
 ## À savoir
-- `Général` : tout a été vérifié sur images hors de Roblox. Il reste à exécuter les recettes dans Studio et à vérifier en jeu (éclairage, collisions).
-- `I0341` : banc : la liste donnait 13,6 de haut, fait à 4,6 avec une assise à 1,85.
-- `I0340` : table : la liste donnait 8,5 de haut, faite à 3,25 et 4,7 de large pour rester à l'échelle du personnage.
+- `Vérification` : chaque modèle a été regardé sur image, et `outils/trous.js` a cherché les trous sous 14 angles. Le pire cas restant montre environ 2 % de dos de faces, surtout vu de dessous (lustre, bas des toits).
+- `Pas encore fait` : rien n'a été ouvert dans Roblox Studio. À vérifier là-bas : lumière, collisions, vitesse. `outils/DansStudio.luau` doit exécuter une recette dans Studio, il n'a pas été testé.
+- `Import simple` : les fichiers `glb/` s'importent avec l'importateur 3D de Studio (1 unité = 1 stud).
+- `Poids` : en moyenne 11 000 triangles par modèle, au-dessus de la cible de 2 000 à 9 000. Les tours, couronnes et le portail (34 000 en trois pièces) sont les plus lourds. Aucune pièce ne dépasse 20 000.
+- `Tours` : les étages sont pleins par défaut. Pour percer une porte ou une fenêtre, remplir `OUVERTURES` (E0001, E0002, E0032) ou ajouter `ouvertures` dans la recette ; cela ne marche que pour les tours rondes et n'a pas été essayé.
+- `I0341` : banc : 4,6 de haut au lieu de 13,6, assise à 1,85.
+- `I0340` : table longue : 3,25 de haut et 4,7 de large au lieu de 8,5 et 11,3.
+- `I0342` : table haute : 3,4 de haut au lieu de 22, et 4,6 de profondeur au lieu de 15,1.
+- `I0530, I0395, I0415` : tables : plateau ramené à 3,3 ou 3,4 de haut ; les objets posés dessus comptent dans la hauteur totale.
+- `E0225` : arche du viaduc : 9,3 de large au lieu de 30, pour se raccorder à l'arche ruinée E0226.
+- `I0360` : poutre à la figure ailée : visage simple, le modèle le moins fin de la série.
+- `E0065` : corniche de la tour du Chêne : ronde (27,8 x 27,8) au lieu de 27 x 21, pour s'ajuster à la tour.
 
 ## Faits
 
@@ -169,7 +178,49 @@
 | E0054 | Tour_Lune_Contrefort |
 | E0064 | Tour_Chene_Contrefort |
 | E0074 | Tour_Cloches_Contrefort |
+| E0208 | Cloitre_Arcade_simple |
+| E0209 | Cloitre_Arcade_double |
+| E0210 | Cloitre_Arcade_trefle |
+| E0251 | Porterie_Voute_passage |
+| E0219 | Cloitre_Dalle_rosette |
+| E0262 | Remparts_Chemin_ronde |
+| I0345 | GrandeSalle_Estrade |
+| I0360 | GrandeSalle_Poutre_ange |
+| I0362 | GrandeSalle_Arc_porte |
+| I0387 | Escaliers_Porte_double |
+| I0365 | Escaliers_Volee_droite |
+| I0366 | Escaliers_Volee_courbe |
+| I0367 | Escaliers_Palier |
+| I0368 | Escaliers_Vis |
+| E0205 | GrandeSalle_Marches |
+| E0008 | Tour_Astronomie_Balcon |
+| E0018 | Tour_Horloge_Balcon |
+| E0028 | Tour_Bibliotheque_Balcon |
+| E0037 | Tour_Direction_Balcon |
+| E0046 | Tour_Heron_Balcon |
+| E0224 | Viaduc_Pile_basse |
+| E0225 | Viaduc_Arc_pointu |
+| E0226 | Viaduc_Arc_ruine |
+| E0227 | Viaduc_Tympan |
+| E0228 | Viaduc_Clef_de_voute |
+| I0342 | GrandeSalle_Table_haute |
+| I0357 | GrandeSalle_Pupitre |
+| I0386 | Escaliers_Console |
+| I0395 | Bibliotheque_Table_lecture |
+| I0409 | Bibliotheque_Lutrin |
+| I0415 | Potions_Table_travail |
+| I0397 | Bibliotheque_Fauteuil_cuir |
+| I0398 | Bibliotheque_Tabouret_marches |
+| I0431 | Potions_Tabouret_potions |
+| I0436 | SalonNord_Canape |
+| I0364 | GrandeSalle_Dressoir |
+| I0389 | Bibliotheque_Etagere_haute |
+| I0391 | Bibliotheque_Etagere_chainee |
+| I0347 | GrandeSalle_Chenets |
+| I0428 | Potions_Four |
+| E0252 | Porterie_Torchere |
+| I0396 | Bibliotheque_Lampe_verte |
 
 ## Restants
 
-E0208 Cloitre_Arcade_simple, E0209 Cloitre_Arcade_double, E0210 Cloitre_Arcade_trefle, E0251 Porterie_Voute_passage, E0219 Cloitre_Dalle_rosette, E0262 Remparts_Chemin_ronde, I0345 GrandeSalle_Estrade, I0360 GrandeSalle_Poutre_ange, I0362 GrandeSalle_Arc_porte, I0387 Escaliers_Porte_double, I0365 Escaliers_Volee_droite, I0366 Escaliers_Volee_courbe, I0367 Escaliers_Palier, I0368 Escaliers_Vis, E0205 GrandeSalle_Marches, E0008 Tour_Astronomie_Balcon, E0018 Tour_Horloge_Balcon, E0028 Tour_Bibliotheque_Balcon, E0037 Tour_Direction_Balcon, E0046 Tour_Heron_Balcon, E0224 Viaduc_Pile_basse, E0225 Viaduc_Arc_pointu, E0226 Viaduc_Arc_ruine, E0227 Viaduc_Tympan, E0228 Viaduc_Clef_de_voute, I0342 GrandeSalle_Table_haute, I0357 GrandeSalle_Pupitre, I0386 Escaliers_Console, I0395 Bibliotheque_Table_lecture, I0409 Bibliotheque_Lutrin, I0415 Potions_Table_travail, I0397 Bibliotheque_Fauteuil_cuir, I0398 Bibliotheque_Tabouret_marches, I0431 Potions_Tabouret_potions, I0436 SalonNord_Canape, I0364 GrandeSalle_Dressoir, I0389 Bibliotheque_Etagere_haute, I0391 Bibliotheque_Etagere_chainee, I0347 GrandeSalle_Chenets, I0428 Potions_Four, E0252 Porterie_Torchere, I0396 Bibliotheque_Lampe_verte
+aucun
