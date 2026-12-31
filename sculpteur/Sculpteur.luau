@@ -21,6 +21,8 @@ function S.grille(o,z,as,bs,pos,dehors) local P={} local N={} local na,nb=#as,#b
 	for _,f in F do local i,j,n=f[1],f[2],f[3]*s for _,q in {{i,j},{i+1,j},{i+1,j+1},{i,j+1}} do N[q[1]][q[2]]+=n end end
 	local I={} for i=1,na do I[i]={} for j=1,nb do local n=N[i][j] o.v[#o.v+1]={p=P[i][j],n=n.Magnitude>1e-9 and n.Unit or Vector3.yAxis,z=z,a=as[i],b=bs[j]} I[i][j]=#o.v end end
 	for i=1,na-1 do for j=1,nb-1 do local a,b,c,d=I[i][j],I[i+1][j],I[i+1][j+1],I[i][j+1] if s>0 then o.t[#o.t+1]={a,b,c} o.t[#o.t+1]={a,c,d} else o.t[#o.t+1]={a,c,b} o.t[#o.t+1]={a,d,c} end end end end
+-- detache dans un nouvel objet ce qui a ete ajoute apres le point nv,nt ; la peinture reste commune (peindre o d'abord)
+function S.detacher(o,nv,nt) local q=setmetatable({v={},t={}},{__index=o}) for i=nv+1,#o.v do q.v[i-nv]=o.v[i] o.v[i]=nil end for i=nt+1,#o.t do local t=o.t[i] q.t[i-nt]={t[1]-nv,t[2]-nv,t[3]-nv} o.t[i]=nil end return q end
 -- copie symetrique de tout ce qui existe deja
 function S.symetrie(o,k) local n0,t0=#o.v,#o.t for i=1,n0 do local v=o.v[i] o.v[#o.v+1]={p=v.p*k,n=v.n*k,z=v.z,a=v.a,b=v.b} end local inv=k.X*k.Y*k.Z<0 for i=1,t0 do local t=o.t[i] o.t[#o.t+1]=inv and {t[1]+n0,t[3]+n0,t[2]+n0} or {t[1]+n0,t[2]+n0,t[3]+n0} end end
 -- texture : range les zones dans un carre puis peint chaque pixel
